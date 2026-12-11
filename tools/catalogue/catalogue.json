@@ -1,0 +1,742 @@
+{
+ "products": [
+  {
+   "page": 4,
+   "id": "dolce-black-olives-sliced",
+   "brand": "dolce",
+   "range": "olives-pickles",
+   "name": "Black Olives, Sliced",
+   "grade": null,
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "440 g",
+     "units": 12,
+     "drained": "235 g"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "id": "dolce-green-olives-sliced",
+   "brand": "dolce",
+   "range": "olives-pickles",
+   "name": "Green Olives, Sliced",
+   "grade": null,
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "440 g",
+     "units": 12,
+     "drained": "235 g"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "id": "dolce-pitted-olives",
+   "brand": "dolce",
+   "range": "olives-pickles",
+   "name": "Black & Green Pitted Olives",
+   "grade": null,
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "440 g",
+     "units": 12,
+     "drained": "235 g"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "id": "dolce-jalapenos-sliced",
+   "brand": "dolce",
+   "range": "olives-pickles",
+   "name": "Jalapeños, Sliced",
+   "grade": null,
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "670 g",
+     "units": 12,
+     "drained": "360 g"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "id": "dolce-red-paprika-sliced",
+   "brand": "dolce",
+   "range": "olives-pickles",
+   "name": "Red Paprika, Sliced",
+   "grade": null,
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "670 g",
+     "units": 12,
+     "drained": "360 g"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "id": "dolce-gherkins",
+   "brand": "dolce",
+   "range": "olives-pickles",
+   "name": "Gherkins",
+   "grade": null,
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "670 g",
+     "units": 12,
+     "drained": "360 g"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "id": "dolce-pineapple-sliced",
+   "brand": "dolce",
+   "range": "fruits",
+   "name": "Pineapple, Sliced",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "850 g",
+     "units": 24,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "id": "dolce-pineapple-tidbits",
+   "brand": "dolce",
+   "range": "fruits",
+   "name": "Pineapple Tidbits",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "850 g",
+     "units": 24,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "id": "dolce-fruit-cocktail-nata",
+   "brand": "dolce",
+   "range": "fruits",
+   "name": "Fruit Cocktail with Nata de Coco",
+   "grade": "Premium quality, regular cut",
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "850 g",
+     "units": 24,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "id": "dolce-fruit-cocktail-regular",
+   "brand": "dolce",
+   "range": "fruits",
+   "name": "Fruit Cocktail",
+   "grade": "Premium quality, regular cut",
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "850 g",
+     "units": 24,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "id": "dolce-fruit-cocktail-special",
+   "brand": "dolce",
+   "range": "fruits",
+   "name": "Fruit Cocktail",
+   "grade": "Premium quality, special cut",
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "850 g",
+     "units": 24,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "id": "dolce-red-cherry",
+   "brand": "dolce",
+   "range": "fruits",
+   "name": "Red Cherry, without Stem",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "850 g",
+     "units": 24,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "id": "dolce-red-cherry-stem",
+   "brand": "dolce",
+   "range": "fruits",
+   "name": "Red Cherry, with Stem",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "850 g",
+     "units": 24,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "id": "dolce-alphonso-mango-pulp",
+   "brand": "dolce",
+   "range": "fruits",
+   "name": "Alphonso Mango Pulp",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "850 g",
+     "units": 24,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "id": "dolce-totapuri-mango-pulp",
+   "brand": "dolce",
+   "range": "fruits",
+   "name": "Totapuri Mango Pulp",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "id": "dolce-tandoor-mushroom",
+   "brand": "dolce",
+   "range": "mushrooms",
+   "name": "Tandoor Mushroom, Extra Large",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "800 g",
+     "units": 24,
+     "drained": "400 g"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "id": "dolce-button-mushroom-large",
+   "brand": "dolce",
+   "range": "mushrooms",
+   "name": "Button Mushroom, Large",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "800 g",
+     "units": 24,
+     "drained": "400 g"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "id": "dolce-sliced-mushroom",
+   "brand": "dolce",
+   "range": "mushrooms",
+   "name": "Sliced Mushroom",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "800 g",
+     "units": 24,
+     "drained": "400 g"
+    },
+    {
+     "size": "3 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "id": "dolce-baby-corn",
+   "brand": "dolce",
+   "range": "vegetables",
+   "name": "Baby Corn",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "440 g",
+     "units": 48,
+     "drained": "220 g"
+    },
+    {
+     "size": "850 g",
+     "units": 24,
+     "drained": "410 g"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "id": "dolce-whole-peeled-tomato",
+   "brand": "dolce",
+   "range": "tomato-meals",
+   "name": "Whole Peeled Tomato",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "2.65 kg",
+     "units": 6,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "id": "dolce-tomato-puree",
+   "brand": "dolce",
+   "range": "tomato-meals",
+   "name": "Tomato Puree",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "825 g",
+     "units": 24,
+     "drained": null
+    },
+    {
+     "size": "3 kg",
+     "units": 6,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "id": "dolce-whole-kernel-corn",
+   "brand": "dolce",
+   "range": "vegetables",
+   "name": "Whole Kernel Corn",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "440 g",
+     "units": 48,
+     "drained": "220 g"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "id": "dolce-cream-style-corn",
+   "brand": "dolce",
+   "range": "vegetables",
+   "name": "Cream Style Sweet Corn",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "440 g",
+     "units": 48,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "id": "dolce-baked-beans",
+   "brand": "dolce",
+   "range": "tomato-meals",
+   "name": "Baked Beans in Tomato Sauce",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "450 g",
+     "units": 48,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "id": "dolce-veg-soya-chaap",
+   "brand": "dolce",
+   "range": "tomato-meals",
+   "name": "Veg Soya Chaap",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "850 g",
+     "units": 24,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "id": "dolce-green-peas",
+   "brand": "dolce",
+   "range": "vegetables",
+   "name": "Green Peas in Brine",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "800 g",
+     "units": 24,
+     "drained": "400 g"
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "id": "dolce-sarson-da-saag",
+   "brand": "dolce",
+   "range": "tomato-meals",
+   "name": "Sarson da Saag",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "800 g",
+     "units": 12,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "id": "divine-tandoor-mushroom",
+   "brand": "divine",
+   "range": "mushrooms",
+   "name": "Tandoor Mushroom, Extra Large",
+   "grade": null,
+   "packs": [
+    {
+     "size": "800 g",
+     "units": 12,
+     "drained": "400 g"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "id": "divine-button-mushroom-large",
+   "brand": "divine",
+   "range": "mushrooms",
+   "name": "Button Mushroom, Large",
+   "grade": null,
+   "packs": [
+    {
+     "size": "800 g",
+     "units": 12,
+     "drained": "400 g"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "id": "divine-button-mushroom-regular",
+   "brand": "divine",
+   "range": "mushrooms",
+   "name": "Button Mushroom, Regular",
+   "grade": null,
+   "packs": [
+    {
+     "size": "800 g",
+     "units": 12,
+     "drained": "400 g"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "id": "divine-sliced-mushroom",
+   "brand": "divine",
+   "range": "mushrooms",
+   "name": "Sliced Mushroom",
+   "grade": null,
+   "packs": [
+    {
+     "size": "800 g",
+     "units": 12,
+     "drained": "400 g"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "id": "divine-baby-corn",
+   "brand": "divine",
+   "range": "vegetables",
+   "name": "Baby Corn",
+   "grade": null,
+   "packs": [
+    {
+     "size": "850 g",
+     "units": 12,
+     "drained": "410 g"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "id": "divine-tomato-puree",
+   "brand": "divine",
+   "range": "tomato-meals",
+   "name": "Tomato Puree",
+   "grade": null,
+   "packs": [
+    {
+     "size": "825 g",
+     "units": 12,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "id": "divine-pineapple-sliced",
+   "brand": "divine",
+   "range": "fruits",
+   "name": "Pineapple, Sliced",
+   "grade": null,
+   "packs": [
+    {
+     "size": "850 g",
+     "units": 12,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "id": "divine-fruit-cocktail-nata",
+   "brand": "divine",
+   "range": "fruits",
+   "name": "Fruit Cocktail with Nata de Coco",
+   "grade": "Regular cut",
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "850 g",
+     "units": 12,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "id": "divine-fruit-cocktail-regular",
+   "brand": "divine",
+   "range": "fruits",
+   "name": "Fruit Cocktail",
+   "grade": "Regular cut",
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "850 g",
+     "units": 12,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "id": "divine-fruit-cocktail-special",
+   "brand": "divine",
+   "range": "fruits",
+   "name": "Fruit Cocktail",
+   "grade": "Special cut",
+   "packs": [
+    {
+     "size": "3.1 kg",
+     "units": 6,
+     "drained": "1.55 kg"
+    },
+    {
+     "size": "850 g",
+     "units": 12,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "id": "divine-red-cherry",
+   "brand": "divine",
+   "range": "fruits",
+   "name": "Red Cherry, without Stem",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "850 g",
+     "units": 12,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "id": "divine-red-cherry-stem",
+   "brand": "divine",
+   "range": "fruits",
+   "name": "Red Cherry, with Stem",
+   "grade": "Premium quality",
+   "packs": [
+    {
+     "size": "850 g",
+     "units": 12,
+     "drained": "425 g"
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "id": "divine-panko",
+   "brand": "divine",
+   "range": "essentials",
+   "name": "Panko Bread Crumbs",
+   "grade": null,
+   "packs": [
+    {
+     "size": "1 kg",
+     "units": 12,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "id": "divine-msg",
+   "brand": "divine",
+   "range": "essentials",
+   "name": "Monosodium Glutamate",
+   "grade": null,
+   "packs": [
+    {
+     "size": "500 g",
+     "units": 50,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "id": "divine-corn-meal",
+   "brand": "divine",
+   "range": "essentials",
+   "name": "Corn Meal",
+   "grade": null,
+   "packs": [
+    {
+     "size": "5 kg",
+     "units": 5,
+     "drained": null
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "id": "divine-lime-juice",
+   "brand": "divine",
+   "range": "essentials",
+   "name": "Lime Juice",
+   "grade": null,
+   "packs": [
+    {
+     "size": "250 ml",
+     "units": 48,
+     "drained": null
+    }
+   ]
+  }
+ ],
+ "ranges": {
+  "olives-pickles": "Olives, jalapeños and pickles",
+  "fruits": "Fruits and mango pulp",
+  "mushrooms": "Mushrooms",
+  "vegetables": "Corn, peas and vegetables",
+  "tomato-meals": "Tomatoes, beans and ready meals",
+  "essentials": "Kitchen essentials"
+ },
+ "notes": [
+  "Sliced Mushroom 3 kg: source says 'Drained Wt. 1.55 g'; shown as 1.55 kg.",
+  "Tomato Puree bulk: source says '3 kg X 3kg 6 Units'; shown as 3 kg x 6.",
+  "Spelling fixed: 'Toamto' to Tomato, 'Peprika' to Paprika, 'certi ied' to certified."
+ ]
+}

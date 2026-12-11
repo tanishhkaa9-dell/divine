@@ -1,0 +1,109 @@
+@font-face { font-family: "Bricolage"; src: url("{FONTS}/bricolage-grotesque/files/bricolage-grotesque-latin-standard-normal.woff2") format("woff2"); font-weight: 200 800; font-stretch: 75% 100%; }
+@font-face { font-family: "Instrument"; src: url("{FONTS}/instrument-sans/files/instrument-sans-latin-standard-normal.woff2") format("woff2"); font-weight: 400 700; font-stretch: 75% 100%; }
+
+@page { size: A4; margin: 0; }
+:root {
+  --green: #0f592f; --forest: #062a17; --leaf: #a6dd3e; --saffron: #f5a11c;
+  --mist: #f2f5ef; --mist2: #e6ece3; --ink: #0e2116; --ink2: #3f5446; --line: rgba(14,33,22,.14);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Instrument", sans-serif; color: var(--ink); counter-reset: pg; font-size: 9.5pt; line-height: 1.45; }
+h1, h2, h3, h4 { font-family: "Bricolage", sans-serif; letter-spacing: -0.02em; }
+
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; break-after: page; padding: 12mm 12mm 16mm; background: #fff; counter-increment: pg; }
+.page:last-child { page-break-after: auto; }
+.body { height: 268mm; overflow: hidden; }
+.folio { position: absolute; left: 12mm; right: 12mm; bottom: 7mm; display: flex; justify-content: space-between; align-items: center; border-top: 0.4mm solid var(--green); padding-top: 2.4mm; font-size: 8pt; color: var(--ink2); }
+.folio span:first-child::before { content: "Divine Agro Foods   |   "; white-space: pre; color: var(--green); font-weight: 600; }
+.folio .n::after { content: counter(pg); font-family: "Bricolage"; font-weight: 700; color: var(--green); font-size: 10pt; }
+.products::before, .plain::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4mm; background: linear-gradient(90deg, var(--green) 0 70%, var(--saffron) 70% 100%); }
+
+/* ---------- cover */
+.cover { background: var(--forest); color: #fff; padding: 18mm 16mm; }
+.cover-glow { position: absolute; inset: 0; background: radial-gradient(60% 45% at 70% 72%, rgba(166,221,62,.22), transparent 70%), radial-gradient(70% 40% at 50% 108%, rgba(245,161,28,.55), transparent 70%), linear-gradient(180deg, #062a17, #0a3a20); }
+.cover-logo { position: relative; height: 34mm; }
+.cover-text { position: relative; margin-top: 16mm; max-width: 150mm; }
+.kicker { font-size: 11pt; color: var(--leaf); font-weight: 600; }
+.cover h1 { font-size: 46pt; line-height: .95; font-weight: 760; margin-top: 4mm; letter-spacing: -0.035em; }
+.cover .lead { font-size: 12.5pt; line-height: 1.45; margin-top: 7mm; color: rgba(255,255,255,.85); max-width: 128mm; }
+.cover-tins { position: absolute; left: 16mm; right: 16mm; bottom: 26mm; height: 100mm; display: flex; justify-content: center; align-items: flex-end; }
+.cover-tins img { height: calc(100% - (var(--i) - 2) * (var(--i) - 2) * 10mm); width: auto; margin: 0 -6mm; filter: drop-shadow(0 6mm 6mm rgba(0,0,0,.45)); }
+.cover-tins img:nth-child(3) { z-index: 3; } .cover-tins img:nth-child(2), .cover-tins img:nth-child(4) { z-index: 2; }
+.cover-foot { position: absolute; left: 16mm; right: 16mm; bottom: 12mm; display: flex; justify-content: space-between; font-size: 10pt; color: #fff; font-weight: 600; }
+
+/* ---------- about */
+.about { background: var(--mist); border-radius: 6mm; padding: 10mm 11mm; margin-top: 4mm; }
+.about h2, .page-title { font-size: 28pt; font-weight: 720; line-height: 1; color: var(--ink); }
+.about .big { font-size: 14pt; line-height: 1.45; margin-top: 6mm; font-family: "Bricolage"; letter-spacing: -0.01em; }
+.about p + p { margin-top: 4mm; font-size: 11pt; color: var(--ink2); }
+.brands { margin-top: 10mm; }
+.brands h3, .howto h3 { font-size: 15pt; font-weight: 700; }
+.brand-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; margin-top: 5mm; }
+.brand { border: 0.3mm solid var(--line); border-radius: 5mm; padding: 6mm; }
+.logo-box { height: 26mm; display: flex; align-items: center; justify-content: center; }
+.logo-box img { max-height: 24mm; max-width: 46mm; }
+.brand p { margin-top: 4mm; font-size: 9.5pt; color: var(--ink2); }
+.howto { margin-top: 10mm; }
+.key { margin-top: 4mm; border-collapse: collapse; width: 100%; font-size: 10pt; }
+.key th { text-align: left; width: 34mm; padding: 2.6mm 0; color: var(--green); font-family: "Bricolage"; }
+.key td { padding: 2.6mm 0; border-bottom: 0.3mm solid var(--line); }
+.key tr:first-child td, .key tr:first-child th { border-top: 0.3mm solid var(--line); }
+.key th { border-bottom: 0.3mm solid var(--line); }
+
+/* ---------- contents */
+.contents { list-style: none; margin-top: 10mm; }
+.contents li { display: flex; align-items: baseline; gap: 3mm; padding: 2.6mm 0; font-size: 12pt; }
+.contents li i { flex: 1; border-bottom: 0.35mm dotted rgba(14,33,22,.35); transform: translateY(-1mm); }
+.contents li b { font-family: "Bricolage"; color: var(--green); font-size: 12pt; min-width: 8mm; text-align: right; }
+.contents .c-brand { margin-top: 6mm; padding-bottom: 1.5mm; border-bottom: 0.5mm solid var(--green); font-family: "Bricolage"; font-weight: 750; font-size: 16pt; color: var(--green); }
+.count { position: absolute; left: 12mm; right: 12mm; bottom: 26mm; background: var(--green); color: #fff; border-radius: 6mm; padding: 8mm 10mm; display: flex; align-items: baseline; gap: 5mm; }
+.count b { font-family: "Bricolage"; font-size: 40pt; line-height: 1; color: var(--saffron); }
+.count span { font-size: 14pt; }
+
+/* ---------- product pages */
+.banner { display: flex; align-items: center; gap: 7mm; background: var(--forest); color: #fff; border-radius: 6mm; padding: 6mm 8mm; height: 38mm; margin: 0 0 6mm; }
+.banner img { height: 28mm; width: auto; background: #fff; border-radius: 4mm; padding: 2mm 3mm; }
+.banner h2 { font-size: 30pt; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
+.banner p { margin-top: 2.5mm; font-size: 10.5pt; color: rgba(255,255,255,.85); max-width: 115mm; }
+.range-head { display: flex; align-items: baseline; gap: 5mm; border-bottom: 0.5mm solid var(--green); padding-bottom: 2mm; margin: 0 0 4.5mm; }
+.range-head h3 { font-size: 15pt; font-weight: 720; color: var(--green); white-space: nowrap; }
+.range-head p { font-size: 8.6pt; color: var(--ink2); line-height: 1.35; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; margin-bottom: 4mm; align-items: start; }
+.card { display: flex; flex-direction: column; }
+.tile { height: 41mm; background: var(--mist); border-radius: 4mm; display: flex; align-items: center; justify-content: center; padding: 1.5mm; }
+.tile img { max-height: 100%; max-width: 100%; }
+.card h4 { font-size: 11.4pt; font-weight: 700; line-height: 1.15; margin-top: 2.6mm; letter-spacing: -0.012em; min-height: 2.3em; display: flex; align-items: flex-end; }
+.grade { font-size: 8.4pt; color: var(--ink2); margin-top: .6mm; }
+.card table { margin-top: 2.4mm; width: 100%; border-collapse: collapse; font-size: 8.8pt; }
+.card th { text-align: left; font-weight: 600; color: var(--green); font-size: 7.2pt; padding: 0 0 .8mm; border-bottom: 0.3mm solid var(--green); }
+.card td { padding: .9mm 0; border-bottom: 0.25mm solid var(--line); font-variant-numeric: tabular-nums; }
+.card th:nth-child(2), .card td:nth-child(2) { text-align: center; }
+.card th:last-child, .card td:last-child { text-align: right; }
+
+/* ---------- packing list */
+.ref-intro { margin-bottom: 6mm; }
+.sub { color: var(--ink2); font-size: 11pt; margin-top: 3mm; }
+.ref-head, .ref-row { display: grid; grid-template-columns: 18mm 1fr 66mm; gap: 3mm; }
+.ref-head { grid-template-columns: 18mm 1fr 22mm 22mm 22mm; background: var(--green); color: #fff; font-family: "Bricolage"; font-weight: 650; font-size: 8.8pt; padding: 2.4mm 3mm; border-radius: 2mm; }
+.ref-head span:nth-child(n+3) { text-align: right; }
+.ref-row { padding: 1.45mm 3mm; border-bottom: 0.25mm solid var(--line); font-size: 9pt; break-inside: avoid; }
+.ref-row > b { color: var(--green); font-size: 8pt; padding-top: .3mm; }
+.ref-row em { display: block; font-style: normal; color: var(--ink2); font-size: 7.6pt; }
+.pk { display: grid; grid-template-columns: repeat(3, 22mm); row-gap: .8mm; font-variant-numeric: tabular-nums; }
+.pk span { text-align: right; }
+.ref-row:nth-of-type(even) { background: #f7f9f5; }
+
+/* ---------- back */
+.back { background: var(--forest); color: #fff; padding: 22mm 18mm; }
+.back-glow { position: absolute; inset: 0; background: radial-gradient(70% 40% at 50% 105%, rgba(245,161,28,.45), transparent 70%), radial-gradient(50% 40% at 85% 10%, rgba(166,221,62,.18), transparent 70%); }
+.back > * { position: relative; }
+.back-logo { height: 34mm; }
+.tagline { margin-top: 10mm; font-family: "Bricolage"; font-size: 30pt; font-weight: 760; line-height: 1; letter-spacing: -0.03em; color: var(--saffron); max-width: 150mm; }
+.back h2 { font-size: 18pt; margin-top: 14mm; font-weight: 700; }
+.back-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm 10mm; margin-top: 12mm; }
+.back-grid h4 { font-size: 10pt; color: var(--leaf); font-weight: 600; font-family: "Instrument"; letter-spacing: 0; }
+.back-grid p { font-size: 13pt; margin-top: 1.5mm; line-height: 1.4; }
+.back-grid .phone { font-family: "Bricolage"; font-size: 22pt; font-weight: 700; color: var(--saffron); }
+.back-brands { position: absolute; left: 18mm; right: 18mm; bottom: 18mm; display: flex; gap: 6mm; align-items: center; background: #fff; border-radius: 6mm; padding: 6mm 8mm; justify-content: space-around; }
+.back-brands img { height: 18mm; width: auto; }
