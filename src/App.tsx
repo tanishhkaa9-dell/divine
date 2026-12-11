@@ -1,6 +1,5 @@
 import { Suspense, lazy, useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
-import { Cursor } from './components/Cursor';
 import { Footer } from './components/Footer';
 import { Nav } from './components/Nav';
 import { ProductSheet, RecipeSheet, useDetail } from './components/Products';
@@ -35,7 +34,6 @@ export default function App() {
 
   return (
     <>
-      <Cursor />
       <Nav />
       <main id="main" tabIndex={-1} className="outline-none">
         <Suspense fallback={<div data-theme="dark" className="min-h-[100svh] bg-forest" />}>

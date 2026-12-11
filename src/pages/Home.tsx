@@ -3,7 +3,7 @@ import { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Magnetic } from '../components/Cursor';
 import { DragRail } from '../components/DragRail';
-import { IconArrow, IconClock, IconDrag, IconPause, IconPlay, IconWhatsApp } from '../components/Icons';
+import { IconArrow, IconClock, IconPause, IconPlay, IconWhatsApp } from '../components/Icons';
 import { TinStage } from '../components/TinStage';
 import { DISHES, DishKey, VIDEO_CHAPTERS } from '../data/catalog';
 import { PRODUCTS } from '../data/products';
@@ -13,7 +13,6 @@ import { scrollToEl, scrollToY } from '../lib/smooth';
 import { SITE, whatsappLink } from '../lib/site';
 
 const HeroScene = lazy(() => import('../three/HeroScene'));
-const RangeScene = lazy(() => import('../three/RangeScene'));
 
 export default function Home() {
   return (
@@ -116,12 +115,6 @@ function Hero() {
           </div>
         </motion.div>
 
-        <motion.p
-          style={reduced ? undefined : { opacity: fade }}
-          className="glass pointer-events-none absolute bottom-[max(1.25rem,env(safe-area-inset-bottom))] left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-full px-4 py-2 text-[0.85rem] text-white/85 md:bottom-8 md:left-auto md:right-10 md:translate-x-0"
-        >
-          <IconDrag className="size-4 text-leaf" /> Drag to turn the tins
-        </motion.p>
       </div>
     </section>
   );
@@ -132,8 +125,6 @@ function Hero() {
 function RangeTour() {
   const host = useRef<HTMLElement>(null);
   const [index, setIndex] = useState(0);
-  const reduced = usePrefersReducedMotion();
-  const keys = RANGES.map((r) => r.tin!);
 
   useEffect(() => {
     let raf = 0;
@@ -175,7 +166,7 @@ function RangeTour() {
           {/* list */}
           <div className="md:col-span-5">
             <h2 className="t-h1 max-md:text-[2rem]">Five ranges in the tin.</h2>
-            <p className="t-body mt-3 max-w-[30rem] text-ink-2 max-md:hidden">Scroll to turn the tin to the next range, or pick one. Kitchen essentials are in <Link to="/products?range=essentials" className="font-semibold text-green underline underline-offset-4">all products</Link>.</p>
+            <p className="t-body mt-3 max-w-[30rem] text-ink-2 max-md:hidden">Scroll to move to the next range, or pick one. Kitchen essentials are in <Link to="/products?range=essentials" className="font-semibold text-green underline underline-offset-4">all products</Link>.</p>
             <ol className="mt-8 hidden gap-1 md:grid" aria-label="Ranges">
               {RANGES.map((x, i) => (
                 <li key={x.id}>
@@ -194,7 +185,7 @@ function RangeTour() {
             </ol>
           </div>
 
-          {/* stage: photo panel with the 3D tin in front */}
+          {/* stage: photo panel */}
           <div className="relative min-h-0 md:col-span-7 md:h-[78svh]">
             <div className="frame absolute inset-0 rounded-[2rem] bg-forest">
               <AnimatePresence initial={false}>
@@ -204,17 +195,6 @@ function RangeTour() {
               </AnimatePresence>
               <div className="absolute inset-0 bg-gradient-to-r from-forest/70 via-forest/10 to-transparent md:from-forest/55" />
             </div>
-            <TinStage
-              label={`${r.tinName} tin. Drag to turn it`}
-              className="absolute inset-y-0 right-0 w-[62%] md:w-[58%]"
-              fallback={<div className="flex h-full items-center justify-center"><img src={`/tins/pack/${r.tin}.webp`} alt="" className="h-[58%] w-auto" /></div>}
-            >
-              {(spin, active, red, ready) => (
-                <Suspense fallback={null}>
-                  <RangeScene keys={keys} index={index} spin={spin} active={active} reduced={red || reduced} onReady={ready} />
-                </Suspense>
-              )}
-            </TinStage>
             <div className="glass pointer-events-auto absolute bottom-4 left-4 max-w-[min(23rem,50%)] rounded-3xl !bg-forest/60 p-5 text-white max-md:hidden">
               <AnimatePresence mode="wait">
                 <motion.div key={r.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.35 }}>
@@ -271,7 +251,7 @@ function Dishes() {
     <section data-theme="dark" className="relative overflow-hidden bg-forest py-24 text-white md:py-32" aria-labelledby="dishes-h">
       <div className="shell mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
         <h2 id="dishes-h" className="t-h1 max-w-[14ch]">What a tin turns into.</h2>
-        <p className="t-lead max-w-[30rem] text-white/75">Five dinners our tins are made for. Drag through them, then open the range behind each one.</p>
+        <p className="t-lead max-w-[30rem] text-white/75">Five dinners our tins are made for. Swipe through them, then open the range behind each one.</p>
       </div>
       <DragRail label="Dishes made with Divine tins" tone="dark">
         {dishes.map(([key, d]) => (

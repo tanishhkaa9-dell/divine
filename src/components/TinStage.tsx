@@ -105,7 +105,6 @@ export function TinStage({
       ref={wrap}
       className={`select-none ${/\b(absolute|fixed|sticky)\b/.test(className) ? '' : 'relative'} ${className}`}
       style={{ touchAction: 'pan-y' }}
-      data-cursor={gl ? 'Drag' : undefined}
       tabIndex={gl ? 0 : -1}
       role={gl ? 'img' : undefined}
       aria-label={gl ? `${label}. Use the left and right arrow keys to turn it.` : undefined}

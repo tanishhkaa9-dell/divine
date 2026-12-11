@@ -4,6 +4,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { lockScroll } from '../lib/smooth';
 import { SITE, whatsappLink } from '../lib/site';
 import { Magnetic } from './Cursor';
+import { CATALOGUE_PDF } from '../data/products';
 import { IconMenu, IconClose, IconWhatsApp } from './Icons';
 
 export const NAV = [
@@ -81,10 +82,19 @@ export function Nav() {
             </ul>
 
             <div className="flex items-center gap-2">
+              <a
+                href={CATALOGUE_PDF}
+                download
+                aria-label="Download catalogue (PDF)"
+                className={`btn hidden h-12 md:inline-flex ${dark ? 'bg-white/14 text-white hover:bg-white/22' : 'btn-ghost-light'}`}
+              >
+                <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 19h14" /></svg>
+                Catalogue
+              </a>
               <Magnetic>
-                <a href={whatsappLink('Hello Divine Agro Foods, I would like to know more about your products.')} target="_blank" rel="noreferrer" className="btn btn-saffron hidden h-12 sm:inline-flex">
+                <a href={whatsappLink('Hello Divine Agro Foods, I would like to know more about your products.')} target="_blank" rel="noreferrer" aria-label="WhatsApp us" className="btn btn-saffron hidden h-12 sm:inline-flex">
                   <IconWhatsApp className="size-5" />
-                  WhatsApp us
+                  <span className="lg:sr-only xl:not-sr-only">WhatsApp us</span>
                 </a>
               </Magnetic>
               <button
@@ -122,6 +132,10 @@ export function Nav() {
               ))}
             </ul>
             <div className="mt-auto grid gap-3">
+              <a href={CATALOGUE_PDF} download className="btn glass w-full text-white">
+                <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 19h14" /></svg>
+                Download catalogue (PDF)
+              </a>
               <a href={whatsappLink('Hello Divine Agro Foods, I would like to know more about your products.')} target="_blank" rel="noreferrer" className="btn btn-saffron w-full">
                 <IconWhatsApp className="size-5" /> WhatsApp {SITE.phoneDisplay}
               </a>
